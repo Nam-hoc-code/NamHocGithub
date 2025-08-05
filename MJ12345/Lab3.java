@@ -1,4 +1,4 @@
-package Basic_Java;
+package MJ12345;
 // Bài 1: Viết chương trình nhập vào 1 số nguyên từ bàn phím. Hiển thị kết quả số đấy là số
 // nguyên tố hay không ?     
 

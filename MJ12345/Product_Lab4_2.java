@@ -1,4 +1,4 @@
-package Basic_Java;
+package MJ12345;
 
 import java.util.Scanner;
 

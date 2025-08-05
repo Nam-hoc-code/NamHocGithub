@@ -1,4 +1,4 @@
-package Basic_Java;
+package MJ12345;
 //     public static void main(String[] args) {
 //         String [] pkm = {"PI","KA","CHU"};
 

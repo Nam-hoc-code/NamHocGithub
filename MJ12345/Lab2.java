@@ -2,7 +2,7 @@
 // Viết chương trình nhập vào 2 số nguyên a và b. Tính toán nghiệm của phương trình
 // trên
 
-package Basic_Java;
+package MJ12345;
 // import java.util.Scanner;
 // public class Lab2 {
 //  public static void main(String[] args) {

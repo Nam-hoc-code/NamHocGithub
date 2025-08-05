@@ -1,4 +1,4 @@
-package Basic_Java;
+package MJ12345;
 
 import java.util.Scanner;
 
@@ -30,11 +30,10 @@ public class Switch {
             case 3:
                 System.out.println("Exited program");
                 // System.exit(0); // Dừng chương trình 
-                break; // dùng một khối lệnh case, while.
+                // break; // dùng một khối lệnh case, while.
             default:
                 System.out.println("Invalid selection. Please try again.");
         }
-
     } while (option < 1 && option > 3);
 
     scanner.close();

@@ -1,4 +1,4 @@
-package Basic_Java;
+package MJ12345;
 // For loop
 public class Loop {
     public static void main(String[] args) {

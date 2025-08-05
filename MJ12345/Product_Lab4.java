@@ -1,4 +1,4 @@
-package Basic_Java;
+package MJ12345;
 
 public class Product_Lab4 {
     private String name;
@@ -19,10 +19,12 @@ public class Product_Lab4 {
     // ngoài class
     public String getName() {
         return this.name; 
-    }       
+    }
+           
     public double getPrice() {
         return this.price; 
     }
+
     public double getTax() {
         return this.tax; 
     }
@@ -31,12 +33,9 @@ public class Product_Lab4 {
         System.out.println("Name is : "+ this.name + ", Price is : " + this.price + ", Tax : " + (this.price*this.tax));
     }
 
-
-
     public double getTaxPrice(double price,double tax) {
         return price * tax;
     }
-
 
     public void nhapThongTin_Name(String name){
         this.name = name;

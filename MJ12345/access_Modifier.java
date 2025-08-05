@@ -1,4 +1,4 @@
-package Basic_Java;
+package MJ12345;
 
 public class access_Modifier {
     public int a; // dùng được cho bất cứ đâu

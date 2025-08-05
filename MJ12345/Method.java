@@ -6,7 +6,7 @@
 //         System.out.println("Max is : " + c);
 //     }
 // }
-package Basic_Java;
+package MJ12345;
 import java.util.Scanner;
 public class Method {
     public static void main(String[] args) {

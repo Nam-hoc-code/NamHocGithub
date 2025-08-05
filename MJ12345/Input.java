@@ -1,4 +1,4 @@
-// package Basic_Java
+package MJ12345;
 // Cách để nhập dữ liệu từ bàn phím ( input )
 import java.util.Scanner; // thư viện Scanner
 

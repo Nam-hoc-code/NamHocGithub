@@ -1,5 +1,5 @@
 // 2. Sum of Two Numbers
-package Baitap;
+package HW7678;
 
 import java.util.Scanner;
 

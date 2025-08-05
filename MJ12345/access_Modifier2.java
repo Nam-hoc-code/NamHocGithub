@@ -1,4 +1,4 @@
-package Basic_Java;
+package MJ12345;
 
 public class access_Modifier2 {
     public static void main(String[] args) {

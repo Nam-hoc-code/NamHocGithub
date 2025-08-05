@@ -1,4 +1,4 @@
-package Basic_Java;
+package MJ12345;
 // B1 : Viết chương trình nhập tên của sinh viên, điểm trung bình từ bàn phím :
 
 // import java.util.Scanner;
