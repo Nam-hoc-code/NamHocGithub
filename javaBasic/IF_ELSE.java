@@ -47,3 +47,5 @@ public class IF_ELSE {
         scanner.close();
     }
 }
+// --Tenten
+// So sánh hai chuỗi dùng: string_a.equal(string_b)

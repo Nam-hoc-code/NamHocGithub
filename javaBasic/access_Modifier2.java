@@ -6,7 +6,7 @@ public class access_Modifier2 {
         object.a = 10;
         object.b = 10;
         object.c = 10;
-        object.d = 10;
+        // object.d = 10;
     
  }
 }

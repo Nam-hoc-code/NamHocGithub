@@ -22,6 +22,7 @@ public class Input {
         sc.nextLine(); // *** (Vấn đề chính nằm ở việc nextInt ko nhận dấu enter(new line))
         String name  = sc.nextLine();
         System.out.println("Name is :" + name + " and age is : " + age);
+        sc.close();
     }
 
 }

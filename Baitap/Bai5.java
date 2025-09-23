@@ -13,5 +13,6 @@ public class Bai5 {
         int number = scanner.nextInt();
         Bai5 multiplication = new Bai5();
         System.out.println("result = " + multiplication.multiplication(number1, number));
+        scanner.close();
     }
 }

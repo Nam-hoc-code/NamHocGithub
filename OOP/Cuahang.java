@@ -1,4 +1,4 @@
-package Baitap;
+package OOP;
 
 import java.util.Scanner;
 
@@ -9,7 +9,6 @@ public class Cuahang {
     // private int Sdt;
     
     public Cuahang (){
-
     }
     // public Cuahang (String diaChi, int Sdt) {
     //     this.diaChi = diaChi;
@@ -21,6 +20,7 @@ public class Cuahang {
         sanPham = sc.nextInt();
         System.out.print("Xin chào Hãy nhập số sản phẩm bạn muốn mua : ");
         soLuong = sc.nextInt();
+        sc.close();
     }
     // public void nhapThongTinCaNhan(){
     //     Scanner sc1 = new Scanner(System.in);

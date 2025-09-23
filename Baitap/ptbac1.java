@@ -15,7 +15,7 @@ public class ptbac1 {
         }
         else {
             System.out.println("Phương trình vô nghiệm");
-        }
+        }sc.close();
     }
 
 

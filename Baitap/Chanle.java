@@ -6,7 +6,7 @@ public class Chanle {
     int a = sc.nextInt();
     if (a % 2 == 0) {
         System.out.println(a +  " Là số chẵn." );
-    } 
+    } sc.close();
 }
 
 }
