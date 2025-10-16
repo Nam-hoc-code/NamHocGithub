@@ -3,7 +3,13 @@ public class Bank_account {
     private int id;
     private String name;
     private int balance = 0;
+    public String Ngay = "9/10/2025";
 
+    public Bank_account(){
+        name = "Nam";
+        balance = 10;
+
+    }
     public Bank_account(int id, String name){
         this.id = id;
         this.name = name;
@@ -24,6 +30,9 @@ public class Bank_account {
     }
     public int getBalance(){
         return balance;
+    }
+    public String getNgay(){
+        return Ngay;
     }
     public void deposit(int amount){
         balance += amount;
