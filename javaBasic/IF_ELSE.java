@@ -30,19 +30,19 @@ import java.util.Scanner;
 public class IF_ELSE {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        System.out.printf("Nhập vào số tiền thu nhập của bạn (đơn vị triệu đồng) : ");
-        int a = scanner.nextInt();
-        if (a < 10000000) {
-            System.out.println("Không đóng thuế ");
+        System.out.print("Entry you salary (VND) : ");
+        int salary = scanner.nextInt();
+        if (salary < 10000000) {
+            System.out.println("No tax payment");
         }
-        else if (a >= 10000000 && a <= 15000000 ){
-            System.out.println("Thuế 10 % : " + a * 0.1);
+        else if (salary >= 10000000 && salary <= 15000000 ){
+            System.out.printf("Tax payment %,.0f VND%n : ", salary * 0.1);
         }
-        else if (a >= 15000000 && a <= 30000000){
-            System.out.println("Thuế 20 % : " + a * 0.2);
+        else if (salary >= 15000000 && salary <= 30000000){
+            System.out.printf("Tax payment 20 %.0f VND%n: ", salary * 0.2);
         }
         else{
-            System.out.println("Thuế 30 % :" + a * 0.5);
+            System.out.println("Tax payment 30 % :" + salary * 0.5);
         }
         scanner.close();
     }

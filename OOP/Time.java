@@ -73,20 +73,7 @@ public class Time {
         }
     }
 
-    public void display(){
-        String hour = this.hour + "";
-        String minute = this.minute + "";
-        String second = this.second + "";
-
-        if (hour.length() == 1){
-            hour = "0" + hour;
-        }
-        if (minute.length() == 1){
-            minute = "0" + minute;
-        }
-        if (second.length() == 1){
-            second = "0" + second;
-        }
-        System.out.println(hour + ":" + minute + ":" + second);        
+    public String toString() {
+        return hour + " hour " + minute + " minute " + second + " second ";
     }
 }

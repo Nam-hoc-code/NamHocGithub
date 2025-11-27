@@ -76,8 +76,33 @@ public class LinkedList {
         }
 
         temp.next = newNode;
+    }
+    
+    public void soterLinkedList(LinkedList list1, LinkedList list2 ){
+        // Xử lý đầu vào 
+        if (list1 == null && list2 == null){
+            return;
+        }
+        else if (list1 == null && list2 != null){
+            list2.Print();
+            return; 
+        }
+        else if (list1 != null && list2 == null){
+            list1.Print();
+            return;
         }
 
+        LinkedList list3 = new LinkedList();
+
+        LinkedList fakeLL;
+        LinkedList temp = fakeLL;
+        
+
+         
+
+
+    }
+    
     public void Print(){
         LinkedList temp = head;
         while (temp != null){
@@ -95,6 +120,7 @@ public class LinkedList {
         int n = sc.nextInt();
 
         for (int i = 0; i < n; i ++ ){
+            System.out.println("Enter value node : ");
             int value = sc.nextInt();
             list1.addEnd(value);
         }
@@ -104,9 +130,12 @@ public class LinkedList {
         LinkedList list2 = new LinkedList();
 
         for (int i = 0; i < n; i ++ ){
+            
             int value = sc.nextInt();
             list1.addEnd(value);
         }
+
+        
 
         
     }
