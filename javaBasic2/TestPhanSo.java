@@ -11,7 +11,7 @@ public class TestPhanSo {
         newPS  =  a.plusFractions(b);
         System.out.println(newPS.reduceFractions(newPS));
 
-        
+        System.out.println(isValid);
     }
 
 }

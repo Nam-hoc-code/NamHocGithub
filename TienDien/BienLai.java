@@ -1,27 +1,32 @@
 package TienDien;
 import MyLibrary.MyTestInput;
+import java.util.Scanner;
 public class BienLai {
+    Scanner sc = new Scanner(System.in);
 
     // Khái báo thuộc tính
 
-    private KhachHang customer;
-    private int chiSoCu;
-    private int chiSoMoi;
-    private float tienPhaiTra = 0 ;
+    private KhachHang khachHang;
+    private int chiSoCu = 0;
+    private int chiSoMoi = 0;
+    private double tienPhaiTra = 0 ;
 
     // Constructor
 
     public BienLai () {}; 
-    public BienLai (KhachHang customer, int chiSoCu, int chiSoMoi, float tienPhaiTra) {
-        this.customer = customer;
+
+    public BienLai (KhachHang khachHang, int chiSoCu, int chiSoMoi,double tienPhaiTra) {
+        this.khachHang = khachHang;
         this.chiSoCu = chiSoCu;
         this.chiSoMoi = chiSoMoi;
         this.tienPhaiTra = tienPhaiTra;
     }
+    // BienLai KhachHang1 = new BienLai(nam, 4,5,4000);
+
 
     // setter 
-    public void setKhachHang(KhachHang customer) {
-        this.customer = customer;
+    public void setKhachHang(KhachHang khachHang) {
+        this.khachHang = khachHang;
     }
     
     public void setChiSoCu(int chiSoCu) {
@@ -35,7 +40,7 @@ public class BienLai {
     // getter
 
     public String getKhachHang() {
-        return customer.getHoTen();
+        return khachHang.getHoTen();
     }
 
     public int getChiSoCu() {
@@ -48,30 +53,50 @@ public class BienLai {
 
     // method nhập thông tin
 
-    public void nhapThongTinBienLai(KhachHang i) {
+    public void nhapThongTinBienLai(KhachHang khachHang) {
+        this.khachHang = khachHang;
         System.out.println("Thong tin khach hang : ");
-        i.nhapThongTinKhachHang();
-        System.out.println("Nhap chi so cu : ");
+        khachHang.nhapThongTinKhachHang(sc);
         chiSoCu = chiSoMoi;
+        System.out.println("Chi so cu hien tai : " + chiSoCu);
         System.out.println("Nhap chi so moi : ");
-        chiSoMoi = testInputInt(chiSoCu); 
+        chiSoMoi = kienTraChiSoMoi(MyTestInput.inputInteger(sc), chiSoCu);
     }
+
+    // method cập nhật thông tin biên lai
 
     // method print information customer
 
     public void inThongTin() {
-        System.out.println("Chủ hộ : " + customer.getHoTen());
-        System.out.println("Số nhà : " + customer.getSoNha());
-        System.out.println("Mã số công tơ  : " +customer.getMaSoCongTo());
+        System.out.println("Chủ hộ : " + khachHang.getHoTen());
+        System.out.println("Số nhà : " + khachHang.getSoNha());
+        System.out.println("Mã số công tơ  : " + khachHang.getMaSoCongTo());
     }
 
     // method tính tiền điện phải trả 
 
-    public void tinhTien() {
+    public String tinhTien() {
         int soDien = chiSoMoi - chiSoCu;
-        float Gia = soDien * 850000;
+        double Gia = soDien * 850000;
         this.tienPhaiTra = Gia;
         inThongTin();
-        System.out.println("Tiền bạn phải trả là " + Gia);
+        return "Tien ban phai tra la " + String.format("%,.0f", Gia) + " VND";
+        }
+
+
+    // test 
+
+    public int kienTraChiSoMoi(int a,int chiSoCu) {
+        Scanner sc = new Scanner(System.in);
+        while (true) { 
+            if (a > chiSoCu) {
+                System.out.println("Du lieu dau vao hop le");
+                return a;
+            }
+            System.out.println("Nhap so lon hon chi so cu ");
+            a = MyTestInput.inputInteger(sc);
+                        
+        }
+
     }
 }

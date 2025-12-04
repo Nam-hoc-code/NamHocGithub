@@ -1,40 +1,36 @@
 package GT;
 
-import java.util.Arrays;
+// Chuyển đổi nhị phân với kiểu dự liệu truyền vào là chuỗi
 
 public class leetCode67 {
     public static  String addBinary(String a, String b) {
-        int lenStringA = a.length(),lenStringB = b.length();
-        int max = (lenStringA >= lenStringB) ? lenStringA : lenStringB;
-        int min = (lenStringA <= lenStringB) ? lenStringA : lenStringB;
-        Character[] arrayResult = new Character[max + 1];
-        Character residual = '0';
-        int counter = 0;
-        for (int i = min - 1; i >= 0; i --) {
-            if ((a.charAt(i) == '1' && b.charAt(i) == '1')
-              ||(a.charAt(i) == '1' && residual == '1' )
-              ||(b.charAt(i) == '1' && residual == '1' )) {
-                residual = '1';
-                arrayResult[counter] = '0'; 
+        StringBuilder Result = new StringBuilder();
+        int lengthA = a.length() - 1;
+        int lengthB = b.length() - 1;
+        int carry = 0;
+        
+        while (lengthA >= 0 || lengthB >= 0 || carry == 1) {
+            int sum = carry; 
+            // carry (1) + a (1 (49)) - b ( 0 (48)) = 2; carry (0) + 0 (48) - 0 (48) = 0; 
+            // cách cộng tương tự với một số trường hợp khác
+
+            if (lengthA >= 0 ) { // Bảng mã ASCII : '0' = 48, '1' = 49
+                sum += a.charAt(lengthA --) - '0'; // lấy và cộng giá trị a tương tự với b
+            }              
+            if (lengthB >= 0) {
+                sum += b.charAt(lengthB --) - '0';
             }
-            else if (a.charAt(i) == '0' && b.charAt(i) == '0' && residual == '0') {
-                arrayResult[counter] = '0';
-            }
-            else if (a.charAt(i) == '1' && b.charAt(i) == '1' && residual == '1') {
-                residual = '1';
-                arrayResult[counter] = '1';
-            }            
-            else {
-                residual = '0';
-                arrayResult[counter] = '1';
-            }
-            counter ++;
+            // các trường hợp 
+            // sum = 3 (carry = 1, append = 1)
+            // sum = 2 (carry = 1, append = 0)
+            // sum = 1 (carry = 0, append = 1)
+            // sum = 0 (carry = 0, append = 0)
+
+            carry = sum / 2;
+            Result.append(sum % 2);
+
         }
-
-        // if ()
-        // xữ lý chuỗi còn lại 
-
-        return Arrays.toString(arrayResult);
+        return Result.reverse().toString();
     }
     public static void main(String[] args) {
         String a = "1010";
@@ -42,6 +38,9 @@ public class leetCode67 {
         System.out.println(addBinary(a, b));
     }
 }
+
+
+
 
 
 // public class leetCode67 {
