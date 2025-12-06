@@ -60,10 +60,9 @@ public class BienLai {
         chiSoCu = chiSoMoi;
         System.out.println("Chi so cu hien tai : " + chiSoCu);
         System.out.println("Nhap chi so moi : ");
-        chiSoMoi = kienTraChiSoMoi(MyTestInput.inputInteger(sc), chiSoCu);
+        chiSoMoi = kienTraChiSoMoi(MyTestInput.nhapSoNguyenDuong(sc), chiSoCu);
     }
 
-    // method cập nhật thông tin biên lai
 
     // method print information customer
 
@@ -86,17 +85,18 @@ public class BienLai {
 
     // test 
 
-    public int kienTraChiSoMoi(int a,int chiSoCu) {
+    public int kienTraChiSoMoi(int chiSoMoi,int chiSoCu) {
         Scanner sc = new Scanner(System.in);
         while (true) { 
-            if (a > chiSoCu) {
+            if (chiSoMoi > chiSoCu) {
                 System.out.println("Du lieu dau vao hop le");
-                return a;
+                return chiSoMoi;
             }
             System.out.println("Nhap so lon hon chi so cu ");
-            a = MyTestInput.inputInteger(sc);
+            chiSoMoi = MyTestInput.nhapSoNguyenDuong(sc);
                         
         }
 
     }
+    
 }

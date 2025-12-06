@@ -5,23 +5,23 @@ import java.util.Scanner;
 
 public class MyTestInput {
 
-    public static boolean isValidInteger(int i) {
+    public static boolean kiemTraSoNguyenDuong(int i) {
         return i > 0;
     }
 
-    public static boolean isValidName(String s) {
+    public static boolean kiemTraChuoiTen(String s) {
         String regex = "[A-Za-z\s]*";
         return s.matches(regex);
     }
 
-    public static int inputInteger(Scanner sc) {
+    public static int nhapSoNguyenDuong(Scanner sc) {
         int i;
         while (true) {
             try {
-                System.out.println("Entry value : ");
+                System.out.println("Nhap gia tri : ");
                 i = sc.nextInt();
                 sc.nextLine();
-                if (isValidInteger(i)) {
+                if (kiemTraSoNguyenDuong(i)) {
                     return i;
                 }
                 System.out.println("Nhap lai so lon hon 0");
@@ -32,13 +32,13 @@ public class MyTestInput {
         }
     }
 
-    public static String inputString(Scanner sc) {
+    public static String nhapChuoiTen(Scanner sc) {
         while (true) {
             try {
-                System.out.println("Entry string : ");
+                System.out.println("Nhap chuoi : ");
                 String s = sc.nextLine();
 
-                if (isValidName(s)) {
+                if (kiemTraChuoiTen(s)) {
                     return s;
                 }
                 System.out.println("Vui long nhap ten khong co ki hieu dac biet");
@@ -50,9 +50,9 @@ public class MyTestInput {
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        String result = inputString(sc);
+        String result = nhapChuoiTen(sc);
         System.out.println("Kết quả: " + result);
         String s = "hjda hj";
-        System.out.println(isValidName(s));
+        System.out.println(kiemTraChuoiTen(s));
     }
 }
