@@ -51,6 +51,9 @@ public class BienLai {
         return chiSoMoi;
     }
 
+    public double getTienPhaiTra() {
+        return tienPhaiTra;
+    }
     // method nhập thông tin
 
     public void nhapThongTinBienLai(KhachHang khachHang) {
@@ -60,7 +63,7 @@ public class BienLai {
         chiSoCu = chiSoMoi;
         System.out.println("Chi so cu hien tai : " + chiSoCu);
         System.out.println("Nhap chi so moi : ");
-        chiSoMoi = kienTraChiSoMoi(MyTestInput.nhapSoNguyenDuong(sc), chiSoCu);
+        chiSoMoi = MyTestInput.kiemTraChiSoMoi(chiSoCu);
     }
 
 
@@ -83,20 +86,5 @@ public class BienLai {
         }
 
 
-    // test 
-
-    public int kienTraChiSoMoi(int chiSoMoi,int chiSoCu) {
-        Scanner sc = new Scanner(System.in);
-        while (true) { 
-            if (chiSoMoi > chiSoCu) {
-                System.out.println("Du lieu dau vao hop le");
-                return chiSoMoi;
-            }
-            System.out.println("Nhap so lon hon chi so cu ");
-            chiSoMoi = MyTestInput.nhapSoNguyenDuong(sc);
-                        
-        }
-
-    }
     
 }

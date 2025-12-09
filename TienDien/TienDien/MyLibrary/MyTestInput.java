@@ -48,11 +48,26 @@ public class MyTestInput {
         }
     }
 
+// ---------------------------
+    public static int kiemTraChiSoMoi(int chiSoCu) {
+        Scanner sc = new Scanner(System.in);
+        int chiSoMoi = MyTestInput.nhapSoNguyenDuong(sc);
+        while (true) { 
+            if (chiSoMoi > chiSoCu) {
+                System.out.println("Du lieu dau vao hop le ");
+                return chiSoMoi;
+            }
+            System.out.println("Nhap so lon hon chi so cu ");
+            chiSoMoi = MyTestInput.nhapSoNguyenDuong(sc);
+        }
+
+    }
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         String result = nhapChuoiTen(sc);
         System.out.println("Kết quả: " + result);
         String s = "hjda hj";
         System.out.println(kiemTraChuoiTen(s));
+        System.out.print(kiemTraChiSoMoi(5));
     }
 }

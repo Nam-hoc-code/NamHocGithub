@@ -51,11 +51,11 @@ public class KhachHang {
     public void nhapThongTinKhachHang(Scanner sc) {
         System.out.println("Nhap thong tin cua ho gia đinh : ");
         System.out.println("Ten ho : ");
-        this.hoTen = MyTestInput.inputString(sc);
+        this.hoTen = MyTestInput.nhapChuoiTen(sc);
         System.out.println("So nha : ");
-        this.soNha = MyTestInput.inputInteger(sc);
+        this.soNha = MyTestInput.nhapSoNguyenDuong(sc);
         System.out.println("Ma So Cong To : ");
-        this.maSoCongTo = MyTestInput.inputInteger(sc);
+        this.maSoCongTo = MyTestInput.nhapSoNguyenDuong(sc);
     }
 
 
